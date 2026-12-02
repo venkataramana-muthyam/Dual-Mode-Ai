@@ -1,4 +1,24 @@
 import streamlit as st
+
+st.markdown("""
+<style>
+/* Hide header menu */
+#MainMenu {visibility: hidden;}
+header {visibility: hidden;}
+footer {visibility: hidden;}
+
+/* Hide the bottom right profile + Hosted button */
+div[data-testid="stToolbar"] {display: none !important;}
+div[data-testid="stDecoration"] {display: none !important;}
+div[data-testid="stStatusWidget"] {display: none !important;}
+.viewerBadge_container__1QSob {display: none !important;}
+.viewerBadge_link__1S137 {display: none !important;}
+div[class*="viewerBadge"] {display: none !important;}
+a[href*="streamlit.io"] {display: none !important;}
+.stAppDeployButton {display: none !important;}
+button[kind="headerNoPadding"] {display: none !important;}
+</style>
+""", unsafe_allow_html=True)
 import uuid
 import os
 import pandas as pd
