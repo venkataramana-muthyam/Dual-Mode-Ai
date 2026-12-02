@@ -1,20 +1,4 @@
 import streamlit as st
-
-# Hide Footer and Streamlit Branding
-hide_footer_style = """
-<style>
-footer {visibility: hidden;}
-.stAppDeployButton {display: none;}
-div[data-testid="stToolbar"] {visibility: hidden;}
-div[data-testid="stDecoration"] {visibility: hidden;}
-#MainMenu {visibility: hidden;}
-header {visibility: hidden;}
-/* This hides the 'Created by + Hosted with' bottom bar */
-[data-testid="stAppViewBlockContainer"] {padding-bottom: 0px;}
-div[class*="stAppViewContainer"] > div:last-child {display: none;}
-</style>
-"""
-st.markdown(hide_footer_style, unsafe_allow_html=True)
 import uuid
 import os
 import pandas as pd
