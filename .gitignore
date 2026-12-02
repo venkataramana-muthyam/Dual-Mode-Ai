@@ -1,0 +1,9 @@
+.env
+venv/
+__pycache__/
+*.pyc
+data/*.db
+data/*.mp3
+data/*.wav
+chroma_db/
+.streamlit/
